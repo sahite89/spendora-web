@@ -46,3 +46,9 @@ Thumbs.db
 # ia agents skills
 /.agents
 skills-lock.json
+
+# Private implementation plans. Keep only the official template.
+/docs/plans/*
+!/docs/plans/_template/
+/docs/plans/_template/*
+!/docs/plans/_template/plan.md
