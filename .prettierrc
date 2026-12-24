@@ -1,12 +1,22 @@
 {
   "printWidth": 100,
   "singleQuote": true,
+  "semi": true,
+  "tabWidth": 2,
+  "useTabs": false,
+  "trailingComma": "all",
+  "endOfLine": "lf",
+  "arrowParens": "always",
+  "bracketSpacing": true,
   "overrides": [
+    { "files": ".prettierrc", "options": { "parser": "json" } },
     {
-      "files": "*.html",
+      "files": "src/app/**/*.html",
       "options": {
         "parser": "angular"
       }
-    }
+    },
+    { "files": "src/index.html", "options": { "parser": "html" } },
+    { "files": ["tsconfig*.json", ".vscode/*.json"], "options": { "parser": "jsonc" } }
   ]
 }

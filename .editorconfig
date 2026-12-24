@@ -1,17 +1,26 @@
 # Editor configuration, see https://editorconfig.org
 root = true
 
-[*]
+# Match the source and configuration files selected by the formatting scripts.
+[/{src/**.{ts,html,css},eslint.config.js,package.json,angular.json,tsconfig*.json,proxy.conf.json,.postcssrc.json,.prettierrc,.vscode/{extensions,settings}.json}]
 charset = utf-8
 indent_style = space
 indent_size = 2
 insert_final_newline = true
 trim_trailing_whitespace = true
+end_of_line = lf
 
-[*.ts]
+[src/**.ts]
 quote_type = single
 ij_typescript_use_double_quotes = false
 
-[*.md]
-max_line_length = off
-trim_trailing_whitespace = false
+# Leave generated and third-party files inside src to their owners.
+[src/{**/{generated,vendor}/**,**/*.generated.*}]
+charset = unset
+indent_style = unset
+indent_size = unset
+insert_final_newline = unset
+trim_trailing_whitespace = unset
+end_of_line = unset
+quote_type = unset
+ij_typescript_use_double_quotes = unset
