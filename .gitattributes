@@ -1,0 +1,15 @@
+src/**/*.ts text eol=lf
+src/**/*.html text eol=lf
+src/**/*.css text eol=lf
+src/**/generated/** !text !eol
+src/**/*.generated.* !text !eol
+src/**/vendor/** !text !eol
+/eslint.config.js text eol=lf
+/package.json text eol=lf
+/angular.json text eol=lf
+/tsconfig*.json text eol=lf
+/proxy.conf.json text eol=lf
+/.postcssrc.json text eol=lf
+/.prettierrc text eol=lf
+/.vscode/extensions.json text eol=lf
+/.vscode/settings.json text eol=lf

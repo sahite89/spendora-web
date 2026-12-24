@@ -7,7 +7,10 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "lint": "ng lint"
+    "lint": "ng lint",
+    "lint:fix": "ng lint --fix",
+    "format": "prettier --write \"src/**/*.{ts,html,css}\" \"eslint.config.js\" \"package.json\" \"angular.json\" \"tsconfig*.json\" \"proxy.conf.json\" \".postcssrc.json\" \".prettierrc\" \".vscode/{extensions,settings}.json\"",
+    "format:check": "prettier --check \"src/**/*.{ts,html,css}\" \"eslint.config.js\" \"package.json\" \"angular.json\" \"tsconfig*.json\" \"proxy.conf.json\" \".postcssrc.json\" \".prettierrc\" \".vscode/{extensions,settings}.json\""
   },
   "private": true,
   "packageManager": "npm@11.12.1",
